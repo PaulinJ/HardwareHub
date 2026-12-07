@@ -1,0 +1,17 @@
+# build output
+target/
+*.class
+*.war
+
+# NetBeans settings tied to one machine
+nbactions.xml
+nb-configuration.xml
+nbproject/private/
+
+# other IDEs
+.idea/
+*.iml
+.vscode/
+
+# local secrets
+.env
